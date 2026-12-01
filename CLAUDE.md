@@ -42,8 +42,40 @@ Habla siempre en español, corto. En cada respuesta di **nombre + rol** de quien
 - **IA Quest** → videos animados con la voz de Karla.
 - Manuales y plantillas en el Drive de Karla (IDs abajo).
 
-## IDs de Drive
-_Pendiente: Karla los pasa._
+## IDs y enlaces
+| Qué | ID o enlace |
+|---|---|
+| Metricool (cuenta karlabauv@gmail.com) | blogId **8235971**, zona America/Mexico_City (nunca 7691129) |
+| Drive · 01 Mis fotos | 1CMUvgYSEnUYCoDE3UijwCdgKefiO-85m |
+| Drive · ✅ Ya usadas | 1RvkdUdOHLPNSYBk74D9mppvcNKCzkQlh |
+| Drive · 🗑️ Para borrar | 1hACoBDEeRhlySjUiIN7jN86S5dV_djid |
+| Drive · 03 Videos y apuntes de AWS | 1EUgkySUTy3z97b2blpSEjpAsKvoBfEeT |
+| Drive · 04 Posts listos | 1WATeq_wAHhyt1xUBYoUvfOy4Ey1LFVYd |
+| Drive · 05 Guías y productos | 1QHwwwExUYU8lBxEDkVaaJVO2FnoQVryc |
+| Drive · Serie Gratis (registro y plantillas) | 1UBT2baU9U0bFGj12UtheFFzKalJHDMj8 |
+| Drive · gen_v2.js | 1c2EJUQEAXbOx0gn05d9uXDR-009IDgk5 |
+| Drive · story_v2_template.html | 1nSh43tJTlsuSwqAXU-lJTH1ZBO4u0dqo |
+| Drive · IA Quest (plantilla y manual) | 1N32UHrp8QId3jMX35DBBpJ61wqStl23U |
+| Drive · Moodboard | 1lA1hTBeXIJEpQOtzvuIImoIXDS0sDZBy |
+| Notion · Centro de mando | 415f4858cc568102b510c385e019a5c6 |
+| Notion · 📋 Contenido | collection://5a618c50-a6cf-4612-8a48-0a8618ca01f5 |
+| Notion · 🎬 Qué grabar o subir | collection://ff98ec2c-7289-41ca-b716-a54299c63716 |
+| Notion · 📚 Guías y aprendizaje | collection://643b575d-b3a5-45c7-95c3-3d45daa7d2f0 |
+| Manual IA Quest | https://claude.ai/artifact/Gc1KZrBQTR3vDVSbZXy7kt |
+| Diseño · Hecho por mí | https://claude.ai/artifact/6NAZyfRhQAZQYCVq5Eexsq |
+| Lila en Ruta (ideas por lugar) | https://claude.ai/artifact/KuCfzozgep4b6R45hw9Qjp |
 
-## Tareas programadas
-_Pendiente: Karla las pasa; crear con los mismos horarios (zona America/Mexico_City)._
+## Tareas programadas (America/Mexico_City)
+| Tarea | Horario | ID |
+|---|---|---|
+| Serie Gratis · post diario IG 8 am | diario 5:47 | trig_01NsF3RED62BZbK53iz9Y1kv |
+| Serie Gratis · EXTRA 4 pm | diario 13:17 | trig_01LnxGgQf6x9WRUiuXtFtLZe |
+| Lila · Revisión nocturna | diario 21:47 | trig_014JbPFNpfHkRPJ9HCv1ZTyY |
+| Lila · Revisa tus cambios en Notion | dom 14:47 | trig_01D53VJF38Bg8eiZYth7cPDG |
+| Lila · Junta semanal | dom 10:13 | trig_01NgtiJKfB8Lp1LLM93a61gT |
+| Malva · Estudio Creativo | dom 6:37 | trig_01Vz8HrBLayzNMhTSUpArmqm |
+| Aurora · Producto y Aprendizaje | mié 19:17 | trig_01TjcDHqnUNKgsKaaSxdd4Uw |
+
+## Correcciones vigentes
+- Nunca "Comenta DATOS". Cierres distintos cada vez.
+- Estilo v2 = foto a sangre, titular crema Inter Tight 800, estrellitas ✦.
