@@ -65,6 +65,7 @@ Habla siempre en español, corto. En cada respuesta di **nombre + rol** de quien
 | Drive · gen_v2.js | 1c2EJUQEAXbOx0gn05d9uXDR-009IDgk5 |
 | Drive · story_v2_template.html | 1nSh43tJTlsuSwqAXU-lJTH1ZBO4u0dqo |
 | Drive · IA Quest (plantilla y manual) | 1N32UHrp8QId3jMX35DBBpJ61wqStl23U |
+| Drive · 🎨 Biblioteca de fondos (sin IA) | 1ggmP_xq2kTBAz7aDDvPD75TpSG-iX_Ud |
 | Drive · Moodboard | 1lA1hTBeXIJEpQOtzvuIImoIXDS0sDZBy |
 | Notion · Centro de mando | 415f4858cc568102b510c385e019a5c6 |
 | Notion · 📋 Contenido | collection://5a618c50-a6cf-4612-8a48-0a8618ca01f5 |
