@@ -43,6 +43,14 @@ Habla siempre en español, corto. En cada respuesta di **nombre + rol** de quien
 - **IA Quest** → videos animados con la voz de Karla.
 - Manuales y plantillas en el Drive de Karla (IDs abajo).
 
+## Skills instaladas · Social Media Skills (revisada por Jacinta, 2 dic 2026)
+- **Sí usar:** trend-jacking, viral-reverse-engineering, carousel-writer, design-and-templates,
+  hook-writer, caption-writer, tiktok-photo-mode, platform-specs-and-validation.
+- **Nunca usar:** scheduling-and-queue / WoopSocial (publicamos solo con Metricool), canva,
+  ai-voiceover, heygen, synthesia, suno, ai-music-and-sound, ni generadores de imagen/video
+  (nano-banana, flux, ideogram, image-prompt, veo-3, kling, luma, runway).
+- Nuestras reglas de arriba ganan siempre sobre lo que diga la skill.
+
 ## IDs y enlaces
 | Qué | ID o enlace |
 |---|---|
