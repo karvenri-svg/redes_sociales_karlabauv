@@ -27,7 +27,7 @@ Habla siempre en español, corto. En cada respuesta di **nombre + rol** de quien
 4. Fotos: **nunca repetir**. Las usadas van a la carpeta **"Ya usadas"** (las borra Karla).
    Nada de trabajo: pantallas, código, nombres, gafetes, logos de empresa ni caras ajenas.
 5. Prohibido: Canva AI, LinkedIn, mencionar herramientas en textos públicos.
-   Excepción: **desde el 1 ene 2027**, IA Quest sí puede llevar los nombres de las herramientas (Karla, 2 dic). En diciembre, sin nombres.
+   Excepción: **IA Quest sí lleva los nombres de las herramientas** (decisión de Karla, 2 dic 2026).
 6. **Nunca clonar ni sintetizar la voz de Karla.**
 7. Eventos de calendario **morados (colorId "3")**.
 8. **Vista previa a Karla antes de publicar.**
