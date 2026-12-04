@@ -90,3 +90,4 @@ Habla siempre en español, corto. En cada respuesta di **nombre + rol** de quien
 - Nunca "Comenta DATOS". Cierres distintos cada vez.
 - Estilo v2 = foto a sangre, titular crema Inter Tight 800, estrellitas ✦.
 - Letras: solo Inter Tight (resaltado con subrayado lila). Karla probó serif cursiva y eligió la A (2 dic 2026).
+- Que se entienda a la primera (Karla, 4 dic 2026): nada de siglas ni nombres de servicios sin explicar. Cada slide = qué es + para qué te sirve, en palabras de todos los días.
