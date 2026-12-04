@@ -14,6 +14,7 @@ Habla siempre en español, corto. En cada respuesta di **nombre + rol** de quien
 
 ## Karla
 - **Ingeniera en Sistemas Computacionales (IPN, "el Politécnico")** que se cambió al área de datos. Trabajó en 2 empleos a la vez y estudiaba mientras se cambiaba a tecnología. Consejos suyos a su yo de 1er semestre: disfruta ser estudiante, descubre temas de tu área en tendencia, no te compares (cada quien aprende a su ritmo), aprende inglés. **NO es de CDMX** y no se menciona ubicación en textos públicos (ni CDMX ni Edomex).
+- **Daba cursos de Excel** y está armando (en otra sesión) la estrategia para volver a dar cursos uniendo **Excel + IA**. Ir metiendo ese tema en el contenido de forma natural (Karla, 4 dic 2026): menciones a sus cursos, explicar "como en mis cursos de Excel", ideas que preparen el regreso. No inventar fechas, precios ni detalles del curso nuevo.
 - Instagram **@karlabauv2** · TikTok **@karlabauv** (personal).
 - Metas al **6 dic 2026**: IG **1,751** seguidores · TikTok **5,000**.
 
