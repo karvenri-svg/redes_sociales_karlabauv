@@ -69,7 +69,7 @@ Habla siempre en español, corto. En cada respuesta di **nombre + rol** de quien
 | Drive · story_v2_template.html | 1nSh43tJTlsuSwqAXU-lJTH1ZBO4u0dqo |
 | Drive · IA Quest (plantilla y manual) | 1N32UHrp8QId3jMX35DBBpJ61wqStl23U |
 | Drive · 🎨 Biblioteca de fondos (sin IA) | 1ggmP_xq2kTBAz7aDDvPD75TpSG-iX_Ud |
-| Drive · Moodboard | 1lA1hTBeXIJEpQOtzvuIImoIXDS0sDZBy |
+| Pinterest · ideas diseños (reemplaza al Moodboard de Drive) | https://www.pinterest.com/karlabautivar/ideas-dise%C3%B1os.rss |
 | Notion · Centro de mando | 415f4858cc568102b510c385e019a5c6 |
 | Notion · 📋 Contenido | collection://5a618c50-a6cf-4612-8a48-0a8618ca01f5 |
 | Notion · 🎬 Qué grabar o subir | collection://ff98ec2c-7289-41ca-b716-a54299c63716 |
@@ -94,7 +94,7 @@ Habla siempre en español, corto. En cada respuesta di **nombre + rol** de quien
 - Nunca "Comenta DATOS". Cierres distintos cada vez.
 - Estilo v2 = foto a sangre, titular crema Inter Tight 800, estrellitas ✦.
 - Letras (ACTUALIZADO 4 dic 2026, moodboard "Diseños dic 26"): ya NO solo Inter Tight. Mezclar como en sus referencias: serif itálica elegante + sans gruesa/condensada + letra a mano (de su iPad) + letras infladas para el dump del mes. Su color es **LILA** (no rosa): úsalo como acento en todo (títulos, fondos de color, detalles), sin que todo sea lila. Colores y luz de la foto mandan.
-- Moodboard mensual de Karla (PDF en Drive · Moodboard): manda sobre el estilo del mes. Plantillas a intercalar, nunca la misma seguida:
+- Referencias de Karla: su **Pinterest** (ya no hay carpeta Moodboard en Drive; no subir referencias a Drive). Su PDF "Diseños dic 26" ya está resumido aquí. Plantillas a intercalar, nunca la misma seguida:
   1) "Lluvia de ideas": su foto + garabatos y notas a mano alrededor con lo que va aprendiendo.
   2) "Re-introduce": foto con color y luz + mezcla de letras.
   3) "Dump del mes": resumen del mes con letras infladas y doodles.
