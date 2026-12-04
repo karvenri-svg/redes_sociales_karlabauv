@@ -24,7 +24,7 @@ Habla siempre en español, corto. En cada respuesta di **nombre + rol** de quien
 3. Formatos:
    - Video 1080x1920. Texto solo entre **y=220 y y=1440 px**, y **140 px libres a la derecha**.
    - Carrusel IG 1080x1350 · TikTok 1080x1920.
-4. Fotos: se pueden **reusar hasta 3 veces** (Karla, 4 dic 2026), con recorte distinto y al menos 2 semanas entre usos.
+4. Fotos: se pueden **reusar hasta 3 veces** (Karla, 4 dic 2026), con recorte distinto y al menos **1 semana** entre usos. Ir variando: nunca la misma foto en días seguidos.
    Las usadas van a la carpeta **"Ya usadas"** (de ahí se pueden volver a tomar; las borra Karla).
    Nada de trabajo: pantallas, código, nombres, gafetes, logos de empresa ni caras ajenas.
 5. Prohibido: Canva AI, LinkedIn, mencionar herramientas en textos públicos.
@@ -93,7 +93,7 @@ Habla siempre en español, corto. En cada respuesta di **nombre + rol** de quien
 ## Correcciones vigentes
 - Nunca "Comenta DATOS". Cierres distintos cada vez.
 - Estilo v2 = foto a sangre, titular crema Inter Tight 800, estrellitas ✦.
-- Letras (ACTUALIZADO 4 dic 2026, moodboard "Diseños dic 26"): ya NO solo Inter Tight. Mezclar como en sus referencias: serif itálica elegante + sans gruesa/condensada + letra a mano (de su iPad) + letras infladas para el dump del mes. Menos morado en todo; colores y luz de la foto mandan.
+- Letras (ACTUALIZADO 4 dic 2026, moodboard "Diseños dic 26"): ya NO solo Inter Tight. Mezclar como en sus referencias: serif itálica elegante + sans gruesa/condensada + letra a mano (de su iPad) + letras infladas para el dump del mes. Su color es **LILA** (no rosa): úsalo como acento en todo (títulos, fondos de color, detalles), sin que todo sea lila. Colores y luz de la foto mandan.
 - Moodboard mensual de Karla (PDF en Drive · Moodboard): manda sobre el estilo del mes. Plantillas a intercalar, nunca la misma seguida:
   1) "Lluvia de ideas": su foto + garabatos y notas a mano alrededor con lo que va aprendiendo.
   2) "Re-introduce": foto con color y luz + mezcla de letras.
