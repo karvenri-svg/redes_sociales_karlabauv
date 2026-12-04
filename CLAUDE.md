@@ -34,7 +34,7 @@ Habla siempre en español, corto. En cada respuesta di **nombre + rol** de quien
    Excepción: **IA Quest sí lleva los nombres de las herramientas** (decisión de Karla, 2 dic 2026).
 6. **Nunca clonar ni sintetizar la voz de Karla.**
 7. Eventos de calendario **morados (colorId "3")**.
-8. **Vista previa a Karla antes de publicar.**
+8. **Vista previa a Karla antes de publicar.** Además subirla a Drive "04 Posts listos" en carpeta "✏️ Para revisar en iPad · <nombre>" (PDF con todas las slides + JPG sueltas) para que ella las marque con el Pencil y las vuelva a subir ahí.
 9. Limpieza de Drive cada noche a las **03:00 y 04:00**: versiones viejas a la papelera (autorizado).
 10. **Mensaje corto cada noche**: qué salió, limpieza, y máx. 3 cosas para mañana.
 11. **Serie Gratis** **martes y viernes 8:00** (extra **16:00** solo si hay algo importante). Bajó de diaria a 2/semana (auditoría 4 dic 2026):
