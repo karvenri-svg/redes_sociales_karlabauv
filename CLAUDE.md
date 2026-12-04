@@ -13,7 +13,7 @@ Habla siempre en español, corto. En cada respuesta di **nombre + rol** de quien
 - **Aurora · Producto y Aprendizaje**
 
 ## Karla
-- Ingeniera de datos en CDMX.
+- Ingeniera de datos. **NO es de CDMX** y no se menciona ubicación en textos públicos (ni CDMX ni Edomex).
 - Instagram **@karlabauv2** · TikTok **@karlabauv** (personal).
 - Metas al **6 dic 2026**: IG **1,751** seguidores · TikTok **5,000**.
 
@@ -101,4 +101,5 @@ Habla siempre en español, corto. En cada respuesta di **nombre + rol** de quien
   4) "Editorial": texto grande sobre foto, estilo feed de revista.
   Historias: "this or that" con encuesta y portada tipo revista. Portadas de video: su cara + título grande.
 - Auditoría 4 dic 2026: lo que más alcance tiene es **Karla en cámara** e historias personales (graduación IPN 1,170 vistas). Prioridad: videos de ella (los graba ella) + explicaciones con cosas de casa. Ganchos fuertes en el primer segundo.
+- Frases (Karla, 4 dic 2026): nada de frases de relleno inventadas (ej. "mil horas de teclado"). Todo texto sale de algo real que Karla contó o de un dato verificado; si no hay, mejor sin texto.
 - Que se entienda a la primera (Karla, 4 dic 2026): nada de siglas ni nombres de servicios sin explicar. Cada slide = qué es + para qué te sirve, en palabras de todos los días.
