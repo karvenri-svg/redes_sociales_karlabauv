@@ -88,6 +88,7 @@ Habla siempre en español, corto. En cada respuesta di **nombre + rol** de quien
 | Lila · Junta semanal | dom 10:13 | trig_01NgtiJKfB8Lp1LLM93a61gT |
 | Malva · Estudio Creativo | dom 6:37 | trig_01Vz8HrBLayzNMhTSUpArmqm |
 | Aurora · Producto y Aprendizaje | mié 19:17 | trig_01TjcDHqnUNKgsKaaSxdd4Uw |
+| Iris · Tendencias de diseño del mes | día 1, 12:23 | trig_01U1Z62dvk9SicH25DvtCMHK |
 
 ## Correcciones vigentes
 - Nunca "Comenta DATOS". Cierres distintos cada vez.
