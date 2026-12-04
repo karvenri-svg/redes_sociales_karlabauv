@@ -104,7 +104,8 @@ Habla siempre en español, corto. En cada respuesta di **nombre + rol** de quien
   7) "Pregunta": fondo de color, pregunta grande + foto de ella inclinada + respuesta a mano.
   Historias: "this or that" con encuesta y portada tipo revista. Portadas de video: su cara + título grande.
   ROTACIÓN: nunca la misma plantilla 2 veces en 5 posts. Cada mes se agregan al menos 2 plantillas NUEVAS (de su Pinterest/moodboard/tendencias) y se retira la que menos funcionó. Código de ejemplo: scratchpad m1204/gen.js y gen2.js (copiar a Drive cuando se aprueben).
-- Pinterest de Karla: leer su tablero público vía RSS (https://www.pinterest.com/<usuario>/<tablero>.rss) antes de diseñar; lo que guarde ahí manda sobre ideas viejas.
+- Pinterest de Karla: tablero "ideas diseños" → RSS https://www.pinterest.com/karlabautivar/ideas-dise%C3%B1os.rss (imágenes en i.pinimg.com, cambiar /236x/ por /564x/). Leerlo antes de diseñar; lo último que guarde manda sobre ideas viejas.
+  Lectura 4 dic: estilo creadoras brasileñas: título enorme crema/mantequilla (Bricolage Grotesque 800) sobre foto cálida, estrellitas, barra de mensaje tipo iPhone, burbujas de chat, palabra en script mezclada, etiquetas azules tipo iOS. Plantillas 8) "Mensaje" y 9) "Burbujas" (scratchpad m1204/gen3.js).
 - Auditoría 4 dic 2026: lo que más alcance tiene es **Karla en cámara** e historias personales (graduación IPN 1,170 vistas). Prioridad: videos de ella (los graba ella) + explicaciones con cosas de casa. Ganchos fuertes en el primer segundo.
 - Frases (Karla, 4 dic 2026): nada de frases de relleno inventadas (ej. "mil horas de teclado"). Todo texto sale de algo real que Karla contó o de un dato verificado; si no hay, mejor sin texto.
 - Que se entienda a la primera (Karla, 4 dic 2026): nada de siglas ni nombres de servicios sin explicar. Cada slide = qué es + para qué te sirve, en palabras de todos los días.
