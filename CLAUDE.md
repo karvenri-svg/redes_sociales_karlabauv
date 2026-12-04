@@ -86,7 +86,7 @@ Habla siempre en español, corto. En cada respuesta di **nombre + rol** de quien
 | Tarea | Horario | ID |
 |---|---|---|
 | Serie Gratis · IG 8 am | mar y vie 5:47 | trig_01NsF3RED62BZbK53iz9Y1kv |
-| Serie Gratis · EXTRA 4 pm | diario 13:17 | trig_01LnxGgQf6x9WRUiuXtFtLZe |
+| Serie Gratis · EXTRA 4 pm | mar y vie 13:17 (solo si hubo post de las 8, con vista previa) | trig_01LnxGgQf6x9WRUiuXtFtLZe |
 | Lila · Revisión nocturna | diario 21:47 | trig_014JbPFNpfHkRPJ9HCv1ZTyY |
 | Lila · Revisa tus cambios en Notion | dom 14:47 | trig_01D53VJF38Bg8eiZYth7cPDG |
 | Lila · Junta semanal | dom 10:13 | trig_01NgtiJKfB8Lp1LLM93a61gT |
