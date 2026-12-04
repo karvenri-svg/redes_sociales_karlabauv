@@ -13,7 +13,7 @@ Habla siempre en español, corto. En cada respuesta di **nombre + rol** de quien
 - **Aurora · Producto y Aprendizaje**
 
 ## Karla
-- Ingeniera de datos. **NO es de CDMX** y no se menciona ubicación en textos públicos (ni CDMX ni Edomex).
+- **Ingeniera en Sistemas Computacionales (IPN, "el Politécnico")** que se cambió al área de datos. Trabajó en 2 empleos a la vez y estudiaba mientras se cambiaba a tecnología. Consejos suyos a su yo de 1er semestre: disfruta ser estudiante, descubre temas de tu área en tendencia, no te compares (cada quien aprende a su ritmo), aprende inglés. **NO es de CDMX** y no se menciona ubicación en textos públicos (ni CDMX ni Edomex).
 - Instagram **@karlabauv2** · TikTok **@karlabauv** (personal).
 - Metas al **6 dic 2026**: IG **1,751** seguidores · TikTok **5,000**.
 
