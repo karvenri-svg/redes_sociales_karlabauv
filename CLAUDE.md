@@ -92,6 +92,12 @@ Habla siempre en español, corto. En cada respuesta di **nombre + rol** de quien
 ## Correcciones vigentes
 - Nunca "Comenta DATOS". Cierres distintos cada vez.
 - Estilo v2 = foto a sangre, titular crema Inter Tight 800, estrellitas ✦.
-- Letras: solo Inter Tight (resaltado con subrayado lila). Karla probó serif cursiva y eligió la A (2 dic 2026).
+- Letras (ACTUALIZADO 4 dic 2026, moodboard "Diseños dic 26"): ya NO solo Inter Tight. Mezclar como en sus referencias: serif itálica elegante + sans gruesa/condensada + letra a mano (de su iPad) + letras infladas para el dump del mes. Menos morado en todo; colores y luz de la foto mandan.
+- Moodboard mensual de Karla (PDF en Drive · Moodboard): manda sobre el estilo del mes. Plantillas a intercalar, nunca la misma seguida:
+  1) "Lluvia de ideas": su foto + garabatos y notas a mano alrededor con lo que va aprendiendo.
+  2) "Re-introduce": foto con color y luz + mezcla de letras.
+  3) "Dump del mes": resumen del mes con letras infladas y doodles.
+  4) "Editorial": texto grande sobre foto, estilo feed de revista.
+  Historias: "this or that" con encuesta y portada tipo revista. Portadas de video: su cara + título grande.
 - Auditoría 4 dic 2026: lo que más alcance tiene es **Karla en cámara** e historias personales (graduación IPN 1,170 vistas). Prioridad: videos de ella (los graba ella) + explicaciones con cosas de casa. Ganchos fuertes en el primer segundo.
 - Que se entienda a la primera (Karla, 4 dic 2026): nada de siglas ni nombres de servicios sin explicar. Cada slide = qué es + para qué te sirve, en palabras de todos los días.
