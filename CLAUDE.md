@@ -27,6 +27,9 @@ Habla siempre en español, corto. En cada respuesta di **nombre + rol** de quien
 4. Fotos: se pueden **reusar hasta 3 veces** (Karla, 4 dic 2026), con recorte distinto y al menos **1 semana** entre usos. Ir variando: nunca la misma foto en días seguidos.
    Las usadas van a la carpeta **"Ya usadas"** (de ahí se pueden volver a tomar; las borra Karla).
    Nada de trabajo: pantallas, código, nombres, gafetes, logos de empresa ni caras ajenas.
+   **Lo que Karla sube a "01 Mis fotos" ya lo revisó ella: se usa** (Karla, 4 dic 2026). No pedirle borrar ni mover; si algo no va, ella avisa.
+   Solo cuidar al recortar: tapar nombres o pantallas de terceros que se alcancen a leer. La laptop con lámina amarilla/rosa "…PARA BÁSICOS" es de sus cursos de Excel (suya).
+   Hablarle de las fotos por lo que se ve, nunca por código (IMG_xxxx).
 5. Prohibido: Canva AI, LinkedIn, mencionar herramientas en textos públicos.
    Excepción: **IA Quest sí lleva los nombres de las herramientas** (decisión de Karla, 2 dic 2026).
 6. **Nunca clonar ni sintetizar la voz de Karla.**
