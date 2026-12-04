@@ -33,9 +33,11 @@ Habla siempre en español, corto. En cada respuesta di **nombre + rol** de quien
 8. **Vista previa a Karla antes de publicar.**
 9. Limpieza de Drive cada noche a las **03:00 y 04:00**: versiones viejas a la papelera (autorizado).
 10. **Mensaje corto cada noche**: qué salió, limpieza, y máx. 3 cosas para mañana.
-11. **Serie Gratis** diaria **8:00** (extra **16:00** si hay algo importante):
+11. **Serie Gratis** **martes y viernes 8:00** (extra **16:00** solo si hay algo importante). Bajó de diaria a 2/semana (auditoría 4 dic 2026):
     - Solo páginas oficiales. Formato "🔗 URL" por cada cosa.
     - Estilo v2 (foto a sangre, titular crema, estrellitas) + historia con link.
+    - Solo cosas grandes (dinero, eventos, certificaciones, rutas para principiantes). Nada de listas de cursos de servicios técnicos.
+    - Formato distinto cada vez (no repetir "3 cosas + consejo + link en historias" seguido).
 
 ## Estilos aprobados
 - **v2** → posts.
@@ -78,7 +80,7 @@ Habla siempre en español, corto. En cada respuesta di **nombre + rol** de quien
 ## Tareas programadas (America/Mexico_City)
 | Tarea | Horario | ID |
 |---|---|---|
-| Serie Gratis · post diario IG 8 am | diario 5:47 | trig_01NsF3RED62BZbK53iz9Y1kv |
+| Serie Gratis · IG 8 am | mar y vie 5:47 | trig_01NsF3RED62BZbK53iz9Y1kv |
 | Serie Gratis · EXTRA 4 pm | diario 13:17 | trig_01LnxGgQf6x9WRUiuXtFtLZe |
 | Lila · Revisión nocturna | diario 21:47 | trig_014JbPFNpfHkRPJ9HCv1ZTyY |
 | Lila · Revisa tus cambios en Notion | dom 14:47 | trig_01D53VJF38Bg8eiZYth7cPDG |
@@ -90,4 +92,5 @@ Habla siempre en español, corto. En cada respuesta di **nombre + rol** de quien
 - Nunca "Comenta DATOS". Cierres distintos cada vez.
 - Estilo v2 = foto a sangre, titular crema Inter Tight 800, estrellitas ✦.
 - Letras: solo Inter Tight (resaltado con subrayado lila). Karla probó serif cursiva y eligió la A (2 dic 2026).
+- Auditoría 4 dic 2026: lo que más alcance tiene es **Karla en cámara** e historias personales (graduación IPN 1,170 vistas). Prioridad: videos de ella (los graba ella) + explicaciones con cosas de casa. Ganchos fuertes en el primer segundo.
 - Que se entienda a la primera (Karla, 4 dic 2026): nada de siglas ni nombres de servicios sin explicar. Cada slide = qué es + para qué te sirve, en palabras de todos los días.
