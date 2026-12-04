@@ -24,7 +24,8 @@ Habla siempre en español, corto. En cada respuesta di **nombre + rol** de quien
 3. Formatos:
    - Video 1080x1920. Texto solo entre **y=220 y y=1440 px**, y **140 px libres a la derecha**.
    - Carrusel IG 1080x1350 · TikTok 1080x1920.
-4. Fotos: **nunca repetir**. Las usadas van a la carpeta **"Ya usadas"** (las borra Karla).
+4. Fotos: se pueden **reusar hasta 3 veces** (Karla, 4 dic 2026), con recorte distinto y al menos 2 semanas entre usos.
+   Las usadas van a la carpeta **"Ya usadas"** (de ahí se pueden volver a tomar; las borra Karla).
    Nada de trabajo: pantallas, código, nombres, gafetes, logos de empresa ni caras ajenas.
 5. Prohibido: Canva AI, LinkedIn, mencionar herramientas en textos públicos.
    Excepción: **IA Quest sí lleva los nombres de las herramientas** (decisión de Karla, 2 dic 2026).
