@@ -31,6 +31,7 @@ Habla siempre en español, corto. En cada respuesta di **nombre + rol** de quien
    **Lo que Karla sube a "01 Mis fotos" ya lo revisó ella: se usa** (Karla, 4 dic 2026). No pedirle borrar ni mover; si algo no va, ella avisa.
    Solo cuidar al recortar: tapar nombres o pantallas de terceros que se alcancen a leer. La laptop con lámina amarilla/rosa "…PARA BÁSICOS" es de sus cursos de Excel (suya).
    Hablarle de las fotos por lo que se ve, nunca por código (IMG_xxxx).
+   **No poner fotos de su cara de cerca (selfie en primer plano) en posts/carruseles** (Karla, 6 dic 2026: "No pongas fotos de mi cara"). Usar fotos de cuerpo, de lejos, de manos/objetos o sin ella.
 5. Prohibido: Canva AI, LinkedIn, mencionar herramientas en textos públicos.
    Excepción: **IA Quest sí lleva los nombres de las herramientas** (decisión de Karla, 2 dic 2026).
 6. **Nunca clonar ni sintetizar la voz de Karla.**
