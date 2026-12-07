@@ -82,6 +82,7 @@ Habla siempre en español, corto. En cada respuesta di **nombre + rol** de quien
 | Manual IA Quest | https://claude.ai/artifact/Gc1KZrBQTR3vDVSbZXy7kt |
 | Diseño · Hecho por mí | https://claude.ai/artifact/6NAZyfRhQAZQYCVq5Eexsq |
 | Lila en Ruta (ideas por lugar) | https://claude.ai/artifact/KuCfzozgep4b6R45hw9Qjp |
+| Pizarra · Revisión de publicaciones (Karla marca Así sí / Cambiar) | https://claude.ai/artifact/QEfTDzMqcj6YFqiSppCf9R (slug bc2a8e1f-0ab4-4d3b-acb6-ed6f81bc5e08) |
 
 ## Tareas programadas (America/Mexico_City)
 | Tarea | Horario | ID |
