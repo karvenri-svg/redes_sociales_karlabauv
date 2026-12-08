@@ -14,7 +14,8 @@ Habla siempre en español, corto. En cada respuesta di **nombre + rol** de quien
 
 ## Karla
 - **Ingeniera en Sistemas Computacionales (IPN, "el Politécnico")** que se cambió al área de datos. Trabajó en 2 empleos a la vez y estudiaba mientras se cambiaba a tecnología. Consejos suyos a su yo de 1er semestre: disfruta ser estudiante, descubre temas de tu área en tendencia, no te compares (cada quien aprende a su ritmo), aprende inglés. **NO es de CDMX** y no se menciona ubicación en textos públicos (ni CDMX ni Edomex).
-- **Daba cursos de Excel** y está armando (en otra sesión) la estrategia para volver a dar cursos uniendo **Excel + IA**. Ir metiendo ese tema en el contenido de forma natural (Karla, 4 dic 2026): menciones a sus cursos, explicar "como en mis cursos de Excel", ideas que preparen el regreso. No inventar fechas, precios ni detalles del curso nuevo.
+- **Daba cursos de Excel.** La línea **Excel + IA está EN PAUSA** (Karla, 8 dic 2026): no meter contenido de Excel + IA hasta que ella diga. Mencionar que daba cursos de Excel como parte de su historia sí se puede.
+- **Nuevo tema (Karla, 8 dic 2026): "Informe sobre el Futuro del Empleo 2027" (Foro Económico Mundial).** Serie de videos de ella a cámara: "¿Ya leíste el informe? Si eres de tecnología, a qué te vas a dedicar / qué empezar a estudiar". Guía con 7 guiones: https://claude.ai/artifact/UC8aCLchsmbtYtBecsUJ5V. Datos del resumen de su PDF (otro chat); confirmar cada número contra el PDF antes de publicar.
 - Instagram **@karlabauv2** · TikTok **@karlabauv** (personal).
 - Metas al **6 dic 2026**: IG **1,751** seguidores · TikTok **5,000**.
 
@@ -115,4 +116,5 @@ Habla siempre en español, corto. En cada respuesta di **nombre + rol** de quien
   Lectura 4 dic: estilo creadoras brasileñas: título enorme crema/mantequilla (Bricolage Grotesque 800) sobre foto cálida, estrellitas, barra de mensaje tipo iPhone, burbujas de chat, palabra en script mezclada, etiquetas azules tipo iOS. Plantillas 8) "Mensaje" y 9) "Burbujas" (scratchpad m1204/gen3.js).
 - Auditoría 4 dic 2026: lo que más alcance tiene es **Karla en cámara** e historias personales (graduación IPN 1,170 vistas). Prioridad: videos de ella (los graba ella) + explicaciones con cosas de casa. Ganchos fuertes en el primer segundo.
 - Frases (Karla, 4 dic 2026): nada de frases de relleno inventadas (ej. "mil horas de teclado"). Todo texto sale de algo real que Karla contó o de un dato verificado; si no hay, mejor sin texto.
+- Métricas 8 dic 2026 (Metricool, 30 días): IG ~770 seguidores (plano desde el 25 nov), TikTok 1,375 (plano). Carruseles de Serie Gratis: 23–37 de alcance; post personal "De esta Karla a esta" 237; reels de ella 87–271 de alcance (hasta 395 vistas); TikToks 168–391 vistas. Del 26 nov al 8 dic NO salió ningún reel ni TikTok y el alcance se cayó. Regla: mínimo 4 videos de ella por semana; carruseles máx. 2.
 - Que se entienda a la primera (Karla, 4 dic 2026): nada de siglas ni nombres de servicios sin explicar. Cada slide = qué es + para qué te sirve, en palabras de todos los días.
