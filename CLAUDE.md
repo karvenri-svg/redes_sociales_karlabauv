@@ -77,8 +77,8 @@ Habla siempre en español, corto. En cada respuesta di **nombre + rol** de quien
 | Drive · 🎨 Biblioteca de fondos (sin IA) | 1ggmP_xq2kTBAz7aDDvPD75TpSG-iX_Ud |
 | Pinterest · ideas diseños (reemplaza al Moodboard de Drive) | https://www.pinterest.com/karlabautivar/ideas-dise%C3%B1os.rss |
 | Notion · Centro de mando | 415f4858cc568102b510c385e019a5c6 |
-| Notion · 📋 Contenido | collection://5a618c50-a6cf-4612-8a48-0a8618ca01f5 |
-| Notion · 🎬 Qué grabar o subir | collection://ff98ec2c-7289-41ca-b716-a54299c63716 |
+| Notion · 📋 Contenido (TABLA ÚNICA) | collection://5a618c50-a6cf-4612-8a48-0a8618ca01f5 |
+| Notion · 🎬 Qué grabar o subir (ARCHIVO, ya no se usa) | collection://ff98ec2c-7289-41ca-b716-a54299c63716 |
 | Notion · 📚 Guías y aprendizaje | collection://643b575d-b3a5-45c7-95c3-3d45daa7d2f0 |
 | Manual IA Quest | https://claude.ai/artifact/Gc1KZrBQTR3vDVSbZXy7kt |
 | Diseño · Hecho por mí | https://claude.ai/artifact/6NAZyfRhQAZQYCVq5Eexsq |
@@ -95,6 +95,7 @@ Habla siempre en español, corto. En cada respuesta di **nombre + rol** de quien
 | Lila · Junta semanal | dom 10:13 | trig_01NgtiJKfB8Lp1LLM93a61gT |
 | Malva · Estudio Creativo | dom 6:37 | trig_01Vz8HrBLayzNMhTSUpArmqm |
 | Aurora · Producto y Aprendizaje | mié 19:17 | trig_01TjcDHqnUNKgsKaaSxdd4Uw |
+| Iris · Radar semanal de tendencias | sáb 16:41 | trig_01U5MrpgRKr6tbuvQqhBhbLw |
 | Iris · Tendencias de diseño del mes | día 1, 12:23 | trig_01U1Z62dvk9SicH25DvtCMHK |
 
 ## Correcciones vigentes
@@ -118,3 +119,5 @@ Habla siempre en español, corto. En cada respuesta di **nombre + rol** de quien
 - Frases (Karla, 4 dic 2026): nada de frases de relleno inventadas (ej. "mil horas de teclado"). Todo texto sale de algo real que Karla contó o de un dato verificado; si no hay, mejor sin texto.
 - Métricas 8 dic 2026 (Metricool, 30 días): IG ~770 seguidores (plano desde el 25 nov), TikTok 1,375 (plano). Carruseles de Serie Gratis: 23–37 de alcance; post personal "De esta Karla a esta" 237; reels de ella 87–271 de alcance (hasta 395 vistas); TikToks 168–391 vistas. Del 26 nov al 8 dic NO salió ningún reel ni TikTok y el alcance se cayó. Regla: mínimo 4 videos de ella por semana; carruseles máx. 2.
 - Que se entienda a la primera (Karla, 4 dic 2026): nada de siglas ni nombres de servicios sin explicar. Cada slide = qué es + para qué te sirve, en palabras de todos los días.
+- Notion (Karla, 8 dic 2026): **una sola tabla** "📋 Contenido" en el Centro de mando, con el detalle DENTRO de cada fila. Columnas nuevas: Tipo (📌 Publicación / 🔎 Tendencia / 💡 Idea suelta), Plataforma, 📝 Guion, 📁 Archivos (Drive), 🔗 Ver publicación, 📎 Fuente, 🎥 Grabar el, Gancho, Vistas/Alcance/Guardados/Compartidos, 🔥 Potencial. Pestañas: Todo · Calendario · Por aprobar · Por grabar · Tendencias · Resultados · Por tema. Lo viejo (Qué grabar, Guías, tendencias viejas, estudio de mercado) está en "🗄️ Archivo". No crear filas en "Qué grabar o subir".
+- Radar semanal (sábado): Dalia mete métricas de lo nuestro + Iris busca 2 carriles (formatos y noticias de tecnología de nuestros temas), filtro encaja/seguro/a tiempo, máx. 8 filas Tipo 🔎 Tendencia con fuente. Malva lo usa el domingo.
