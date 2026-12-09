@@ -21,8 +21,8 @@ Habla siempre en español, corto. En cada respuesta di **nombre + rol** de quien
 
 ## Reglas
 1. Publicar **diario**. Contenido real, cercano pero profesional; nada infantil ni robótico.
-2. **Metricool (autoPublish true): solo posts y carruseles.** Reels, TikToks de video e historias
-   los sube Karla con canción en tendencia. Excepción: videos con **su voz** salen solos, sin música.
+2. **Metricool (autoPublish true): solo posts y carruseles.** TODO lo que sea video (reels, TikToks, IA Quest, videos con su voz) e historias
+   los sube Karla a mano (Karla, 9 dic 2026). Para cada uno: evento en su calendario con link del video y carpeta, descripción, hashtags y 2 canciones en tendencia (volumen bajito si lleva su voz).
 3. Formatos:
    - Video 1080x1920. Texto solo entre **y=220 y y=1440 px**, y **140 px libres a la derecha**.
    - Carrusel IG 1080x1350 · TikTok 1080x1920.
