@@ -100,6 +100,7 @@ Habla siempre en español, corto. En cada respuesta di **nombre + rol** de quien
 
 ## Correcciones vigentes
 - **Temas (Karla, 6 dic 2026): quedarse en los temas que ya llevamos**: AWS fácil / Estudia AWS conmigo, Sistemas → datos, Vida de ingeniera (de datos), IA, Serie Gratis, y lo personal de su camino (IPN, cursos de Excel). Nada de temas sueltos fuera de eso (ej. el carrusel de cifrado quedó DESCARTADO, no publicar).
+- Público (Karla, 9 dic 2026): NO dirigirse a mujeres. Nada de "juntas", "chicas", "amigas" ni hashtags tipo #MujeresEnTech/#mujeresentecnologia. Usar genérico: "juntos", "todos", "si eres de tecnología".
 - Nunca "Comenta DATOS". Cierres distintos cada vez.
 - Estilo v2 = foto a sangre, titular crema Inter Tight 800, estrellitas ✦.
 - Letras (ACTUALIZADO 4 dic 2026, moodboard "Diseños dic 26"): ya NO solo Inter Tight. Mezclar como en sus referencias: serif itálica elegante + sans gruesa/condensada + letra a mano (de su iPad) + letras infladas para el dump del mes. Su color es **LILA** (no rosa): úsalo como acento en todo (títulos, fondos de color, detalles), sin que todo sea lila. Colores y luz de la foto mandan.
