@@ -92,10 +92,8 @@ Habla siempre en español, corto. En cada respuesta di **nombre + rol** de quien
 |---|---|---|
 | Serie Gratis · HISTORIA | mar y vie 5:47 | trig_01NsF3RED62BZbK53iz9Y1kv |
 | Lila · Revisión nocturna | diario 21:47 | trig_014JbPFNpfHkRPJ9HCv1ZTyY |
-| Lila · Revisa tus cambios en Notion | dom 14:47 | trig_01D53VJF38Bg8eiZYth7cPDG · ⏸️ PAUSADA 15 dic |
 | Malva · Estudio Creativo | dom 6:37 | trig_01Vz8HrBLayzNMhTSUpArmqm |
 | Aurora · Producto y Aprendizaje | mié 19:17 | trig_01TjcDHqnUNKgsKaaSxdd4Uw · ⏸️ PAUSADA 15 dic |
-| Iris · Radar semanal de tendencias | sáb 16:41 | trig_01U5MrpgRKr6tbuvQqhBhbLw · ⏸️ PAUSADA 15 dic |
 | Iris · Radar diario de tendencias (lee su Pinterest + formatos · noticias · IA nueva → ¿video o post?) | diario 0:00 | trig_018a4YfRGQfnuKHRC4235Mwh |
 | Iris · Tendencias de diseño del mes | día 1, 12:23 | trig_01U1Z62dvk9SicH25DvtCMHK |
 
