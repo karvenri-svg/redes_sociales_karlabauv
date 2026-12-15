@@ -23,6 +23,8 @@ Habla siempre en español, corto. En cada respuesta di **nombre + rol** de quien
 1. Publicar **diario**. Contenido real, cercano pero profesional; nada infantil ni robótico.
 2. **Metricool (autoPublish true): solo posts y carruseles.** TODO lo que sea video (reels, TikToks, IA Quest, videos con su voz) e historias
    los sube Karla a mano (Karla, 9 dic 2026). Para cada uno: evento en su calendario con link del video y carpeta, descripción, hashtags y 2 canciones en tendencia (volumen bajito si lleva su voz).
+   **Horario (Karla, 15 dic 2026):** sale de trabajar a las 5 y maneja; NUNCA eventos entre 17:00 y 19:30.
+   Videos salen a las **10:00** (pico de su audiencia en IG y TikTok según Metricool). Lun–vie: evento "📲 Sube y PROGRAMA para <día> 10:00" a las **20:30 de la noche anterior** (lo programa en la app). Sáb/dom: lo sube directo a las 10:00.
 3. Formatos:
    - Video 1080x1920. Texto solo entre **y=220 y y=1440 px**, y **140 px libres a la derecha**.
    - Carrusel IG 1080x1350 · TikTok 1080x1920.
@@ -89,13 +91,13 @@ Habla siempre en español, corto. En cada respuesta di **nombre + rol** de quien
 | Tarea | Horario | ID |
 |---|---|---|
 | Serie Gratis · IG 8 am | mar y vie 5:47 | trig_01NsF3RED62BZbK53iz9Y1kv |
-| Serie Gratis · EXTRA 4 pm | mar y vie 13:17 (solo si hubo post de las 8, con vista previa) | trig_01LnxGgQf6x9WRUiuXtFtLZe |
+| Serie Gratis · EXTRA 4 pm | mar y vie 13:17 (solo si hubo post de las 8, con vista previa) | trig_01LnxGgQf6x9WRUiuXtFtLZe · ⏸️ PAUSADA 15 dic |
 | Lila · Revisión nocturna | diario 21:47 | trig_014JbPFNpfHkRPJ9HCv1ZTyY |
-| Lila · Revisa tus cambios en Notion | dom 14:47 | trig_01D53VJF38Bg8eiZYth7cPDG |
-| Lila · Junta semanal | dom 10:13 | trig_01NgtiJKfB8Lp1LLM93a61gT |
+| Lila · Revisa tus cambios en Notion | dom 14:47 | trig_01D53VJF38Bg8eiZYth7cPDG · ⏸️ PAUSADA 15 dic |
+| Lila · Junta semanal | dom 10:13 | trig_01NgtiJKfB8Lp1LLM93a61gT · ⏸️ PAUSADA 15 dic |
 | Malva · Estudio Creativo | dom 6:37 | trig_01Vz8HrBLayzNMhTSUpArmqm |
-| Aurora · Producto y Aprendizaje | mié 19:17 | trig_01TjcDHqnUNKgsKaaSxdd4Uw |
-| Iris · Radar semanal de tendencias | sáb 16:41 | trig_01U5MrpgRKr6tbuvQqhBhbLw |
+| Aurora · Producto y Aprendizaje | mié 19:17 | trig_01TjcDHqnUNKgsKaaSxdd4Uw · ⏸️ PAUSADA 15 dic |
+| Iris · Radar semanal de tendencias | sáb 16:41 | trig_01U5MrpgRKr6tbuvQqhBhbLw · ⏸️ PAUSADA 15 dic |
 | Iris · Radar diario de tendencias (3 ideas de video a cámara) | lun–vie 7:41 | trig_018a4YfRGQfnuKHRC4235Mwh |
 | Iris · Tendencias de diseño del mes | día 1, 12:23 | trig_01U1Z62dvk9SicH25DvtCMHK |
 
