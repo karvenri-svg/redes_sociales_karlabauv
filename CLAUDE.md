@@ -96,6 +96,7 @@ Habla siempre en español, corto. En cada respuesta di **nombre + rol** de quien
 | Malva · Estudio Creativo | dom 6:37 | trig_01Vz8HrBLayzNMhTSUpArmqm |
 | Aurora · Producto y Aprendizaje | mié 19:17 | trig_01TjcDHqnUNKgsKaaSxdd4Uw |
 | Iris · Radar semanal de tendencias | sáb 16:41 | trig_01U5MrpgRKr6tbuvQqhBhbLw |
+| Iris · Radar diario de tendencias (3 ideas de video a cámara) | lun–vie 7:41 | trig_018a4YfRGQfnuKHRC4235Mwh |
 | Iris · Tendencias de diseño del mes | día 1, 12:23 | trig_01U1Z62dvk9SicH25DvtCMHK |
 
 ## Correcciones vigentes
