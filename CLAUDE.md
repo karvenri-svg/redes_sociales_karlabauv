@@ -24,6 +24,7 @@ Habla siempre en español, corto. En cada respuesta di **nombre + rol** de quien
 2. **Metricool (autoPublish true): solo posts y carruseles.** TODO lo que sea video (reels, TikToks, IA Quest, videos con su voz) e historias
    los sube Karla a mano (Karla, 9 dic 2026). Para cada uno: evento en su calendario con link del video y carpeta, descripción, hashtags y 2 canciones en tendencia (volumen bajito si lleva su voz).
    **Horario (Karla, 15 dic 2026):** sale de trabajar a las 5 y maneja; NUNCA eventos entre 17:00 y 19:30.
+   **Desde el lunes 4 ene 2027: clase de baile los lunes 21:00–22:30.** Lunes sin grabaciones; el evento de "Sube y programa" del lunes va a las 20:00.
    Videos salen a las **10:00** (pico de su audiencia en IG y TikTok según Metricool). Lun–vie: evento "📲 Sube y PROGRAMA para <día> 10:00" a las **20:30 de la noche anterior** (lo programa en la app). Sáb/dom: lo sube directo a las 10:00.
 3. Formatos:
    - Video 1080x1920. Texto solo entre **y=220 y y=1440 px**, y **140 px libres a la derecha**.
@@ -42,9 +43,8 @@ Habla siempre en español, corto. En cada respuesta di **nombre + rol** de quien
 8. **Vista previa a Karla antes de publicar.** Además subirla a Drive "04 Posts listos" en carpeta "✏️ Para revisar en iPad · <nombre>" (PDF con todas las slides + JPG sueltas) para que ella las marque con el Pencil y las vuelva a subir ahí.
 9. Limpieza de Drive cada noche a las **03:00 y 04:00**: versiones viejas a la papelera (autorizado).
 10. **Mensaje corto cada noche**: qué salió, limpieza, y máx. 3 cosas para mañana.
-11. **Serie Gratis** **martes y viernes 8:00** (extra **16:00** solo si hay algo importante). Bajó de diaria a 2/semana (auditoría 4 dic 2026):
+11. **Serie Gratis = SOLO HISTORIAS** (Karla, 15 dic 2026), martes y viernes: 1–3 historias con link que Karla sube a mano (evento 8:15). Ya no carrusel ni Metricool. Sin extra de 16:00:
     - Solo páginas oficiales. Formato "🔗 URL" por cada cosa.
-    - Estilo v2 (foto a sangre, titular crema, estrellitas) + historia con link.
     - Solo cosas grandes (dinero, eventos, certificaciones, rutas para principiantes). Nada de listas de cursos de servicios técnicos.
     - Formato distinto cada vez (no repetir "3 cosas + consejo + link en historias" seguido).
 
@@ -90,11 +90,9 @@ Habla siempre en español, corto. En cada respuesta di **nombre + rol** de quien
 ## Tareas programadas (America/Mexico_City)
 | Tarea | Horario | ID |
 |---|---|---|
-| Serie Gratis · IG 8 am | mar y vie 5:47 | trig_01NsF3RED62BZbK53iz9Y1kv |
-| Serie Gratis · EXTRA 4 pm | mar y vie 13:17 (solo si hubo post de las 8, con vista previa) | trig_01LnxGgQf6x9WRUiuXtFtLZe · ⏸️ PAUSADA 15 dic |
+| Serie Gratis · HISTORIA | mar y vie 5:47 | trig_01NsF3RED62BZbK53iz9Y1kv |
 | Lila · Revisión nocturna | diario 21:47 | trig_014JbPFNpfHkRPJ9HCv1ZTyY |
 | Lila · Revisa tus cambios en Notion | dom 14:47 | trig_01D53VJF38Bg8eiZYth7cPDG · ⏸️ PAUSADA 15 dic |
-| Lila · Junta semanal | dom 10:13 | trig_01NgtiJKfB8Lp1LLM93a61gT · ⏸️ PAUSADA 15 dic |
 | Malva · Estudio Creativo | dom 6:37 | trig_01Vz8HrBLayzNMhTSUpArmqm |
 | Aurora · Producto y Aprendizaje | mié 19:17 | trig_01TjcDHqnUNKgsKaaSxdd4Uw · ⏸️ PAUSADA 15 dic |
 | Iris · Radar semanal de tendencias | sáb 16:41 | trig_01U5MrpgRKr6tbuvQqhBhbLw · ⏸️ PAUSADA 15 dic |
