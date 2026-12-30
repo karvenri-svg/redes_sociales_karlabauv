@@ -31,7 +31,7 @@ Habla siempre en español, corto. En cada respuesta di **nombre + rol** de quien
 - **Fuente única:** Drive "1. Temario Excel + IA 2027 (vigente)" (1mpTYFeKh1P7wKQMmrIAUbe4pq-RAKUnc6xxZERu6Z8Y). Si algo choca con el temario, manda el temario.
 - **Repo de los cursos:** https://github.com/karvenri-svg/academia-ia-excel (página de membresía + `CLAUDE.md` y `docs/` con el historial). Ahí se trabajan temario, clases, archivos de práctica y la página. Aquí (Lila) solo se hace el contenido para promocionarlos.
 - **Ya NO usar** (versiones viejas): temario con "Arranca / Resuelve / Automatiza / Presenta", plan con lanzamiento el 11 ene y grupo en vivo, precios 390 / 790 / 1,390 / 1,690 / 1,990, y la cuenta aparte "Salvia" (no se creó).
-- Lo vigente en corto: lanzamiento desde el 4 ene (Principiante 4 ene, Intermedio 7 ene) · todo grabado · asesoría personalizada $500 · niveles Principiante / Intermedio / Intermedio con Google / Avanzado · precios por mensaje, nunca en anuncios · canal principal Facebook.
+- Lo vigente en corto: lanzamiento desde el 4 ene (Principiante 4 ene, **Intermedio 18 ene**) · todo grabado · asesoría personalizada $500 · niveles Principiante / Intermedio / Intermedio con Google / Avanzado · precios por mensaje, nunca en anuncios · canal principal Facebook.
 
 ## Reglas
 1. Publicar **diario**. Contenido real, cercano pero profesional; nada infantil ni robótico.
@@ -39,7 +39,7 @@ Habla siempre en español, corto. En cada respuesta di **nombre + rol** de quien
    los sube Karla a mano (Karla, 9 dic 2026). Para cada uno: evento en su calendario con link del video y carpeta, descripción, hashtags y 2 canciones en tendencia (volumen bajito si lleva su voz).
    **Horario (Karla, 15 dic 2026):** sale de trabajar a las 5 y maneja; NUNCA eventos entre 17:00 y 19:30.
    **Desde el lunes 4 ene 2027: clase de baile los lunes 21:00–22:30.** Lunes sin grabaciones; el evento de "Sube y programa" del lunes va a las 20:00.
-   **Grabaciones SOLO los domingos (Karla, 29 dic 2026):** entre semana no tiene tiempo. Evento semanal "🎥 Domingo de grabación" 15:00–16:30: graba de golpe los videos de toda la semana (5–7). Formato preferido: su cara en el gancho y el cierre + animación IA Quest o pantalla con su voz en medio. Nunca poner eventos de grabación entre semana. **Las clases de Excel también se graban en domingo** (Karla, 29 dic 2026): dom 3 ene clase muestra + Principiante 1–6 (sale el 4) · dom 10 Intermedio 1–5 · dom 17 Intermedio 6–8 (el Intermedio ya no alcanza el 7 ene; la fecha nueva la decide Karla en el repo de cursos).
+   **Grabaciones SOLO los domingos (Karla, 29 dic 2026):** entre semana no tiene tiempo. Evento semanal "🎥 Domingo de grabación" 15:00–16:30: graba de golpe los videos de toda la semana (5–7). Formato preferido: su cara en el gancho y el cierre + animación IA Quest o pantalla con su voz en medio. Nunca poner eventos de grabación entre semana. **Las clases de Excel también se graban en domingo** (Karla, 29 dic 2026): dom 3 ene clase muestra + Principiante 1–6 (sale el 4) · dom 10 Intermedio 1–5 · dom 17 Intermedio 6–8 (**Intermedio sale el lunes 18 ene**, decisión de Karla 29 dic 2026; ya no el 7 ene).
    Videos salen a las **10:00** (pico de su audiencia en IG y TikTok según Metricool). Lun–vie: evento "📲 Sube y PROGRAMA para <día> 10:00" a las **20:30 de la noche anterior** (lo programa en la app). Sáb/dom: lo sube directo a las 10:00.
 3. Formatos:
    - Video 1080x1920. Texto solo entre **y=220 y y=1440 px**, y **140 px libres a la derecha**.
